@@ -60,13 +60,14 @@ community more time to prepare?
 ### STATS
 
 <p align="center">
-  <img width="300" alt="GitHub Statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zeroshann&theme=tokyonight" />
-  <img width="300" alt="Most Used Languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=zeroshann&theme=tokyonight" />
+  <img width="300" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zeroshann&theme=tokyonight" />
+  <img width="300" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=zeroshann&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img width="450" alt="GitHub Streak" src="https://streak-stats.demolab.com?user=zeroshann&theme=tokyonight&hide_border=true" />
+  <img width="450" src="https://streak-stats.demolab.com?user=zeroshann&theme=tokyonight&hide_border=true" />
 </p>
+
 
 ---
 
